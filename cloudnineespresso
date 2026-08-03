@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Nine Espresso | Luxury Cafe Marine Lines, Mumbai</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldDeep: '#14281d',
+                        emeraldDark: '#0d1c14',
+                        emeraldCard: '#183023',
+                        goldAccent: '#c5a059',
+                        mochaBrown: '#5c4033',
+                        creamLight: '#faf8f5',
+                        creamDark: '#f0eadd',
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- FontAwesome / Lucide Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #faf8f5;
+            color: #1c241e;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .swiper-pagination-bullet-active {
+            background-color: #c5a059 !important;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-goldAccent selection:text-white">
+
+    <!-- NAVIGATION HEADER -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-emeraldDeep/90 backdrop-blur-md border-b border-goldAccent/25 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-goldAccent/20 border border-goldAccent flex items-center justify-center text-goldAccent group-hover:bg-goldAccent group-hover:text-emeraldDeep transition-all">
+                    <i class="fa-solid font-bold fa-mug-hot text-lg"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-serif text-2xl tracking-[0.2em] font-semibold text-[#fdfbf7] leading-none">
+                        CLOUD NINE
+                    </span>
+                    <span class="text-[10px] uppercase tracking-[0.35em] text-goldAccent font-medium mt-1">
+                        ESPRESSO • MUMBAI
+                    </span>
+                </div>
+            </a>
+
+            <!-- Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="text-xs uppercase tracking-[0.2em] text-[#e2dad1] hover:text-goldAccent transition-colors">About</a>
+                <a href="#specialties" class="text-xs uppercase tracking-[0.2em] text-[#e2dad1] hover:text-goldAccent transition-colors">Specialties</a>
+                <a href="#menu" class="text-xs uppercase tracking-[0.2em] text-[#e2dad1] hover:text-goldAccent transition-colors">Menu</a>
+                <a href="#ambience" class="text-xs uppercase tracking-[0.2em] text-[#e2dad1] hover:text-goldAccent transition-colors">Ambience</a>
+                <a href="#contact" class="text-xs uppercase tracking-[0.2em] text-[#e2dad1] hover:text-goldAccent transition-colors">Contact</a>
+            </nav>
+
+            <!-- Reserve Button -->
+            <div>
+                <button onclick="openReserveModal()" class="px-5 py-2.5 text-xs uppercase tracking-[0.2em] font-semibold bg-goldAccent text-emeraldDeep rounded-sm hover:bg-[#fdfbf7] transition-all duration-300 shadow-lg shadow-goldAccent/10">
+                    Reserve Table
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION SLIDER -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden bg-emeraldDark">
+        <div class="swiper hero-swiper w-full h-full">
+            <div class="swiper-wrapper">
+                <!-- Hero Slide 1 -->
+                <div class="swiper-slide relative flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1600&q=80');">
+                    <div class="absolute inset-0 bg-gradient-to-r from-emeraldDark/90 via-emeraldDeep/75 to-[#2c1d18]/80"></div>
+                    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center text-[#fdfbf7]">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-goldAccent/20 border border-goldAccent/40 mb-6 backdrop-blur-sm">
+                            <i class="fa-solid fa-sparkles text-goldAccent text-xs"></i>
+                            <span class="text-xs uppercase tracking-[0.25em] text-[#fdfbf7] font-medium">Marine Line Road, Mumbai</span>
+                        </div>
+                        <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-wide text-[#fdfbf7] leading-[1.1] mb-6">
+                            Sanctuary of High Coffee & Cuisine
+                        </h1>
+                        <p class="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-[#e0d6cb] font-light tracking-wide mb-10 leading-relaxed">
+                            An immersive sensory lounge where single-origin Ethiopian coffees meet artisanal culinary craft in rich emerald & mocha elegance.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                            <a href="#menu" class="px-8 py-4 bg-goldAccent text-emeraldDeep text-xs uppercase tracking-[0.25em] font-semibold hover:bg-[#fdfbf7] transition-all duration-300 w-full sm:w-auto text-center">Explore Menu</a>
+                            <a href="#ambience" class="px-8 py-4 border border-goldAccent/50 text-[#fdfbf7] text-xs uppercase tracking-[0.25em] font-semibold hover:bg-goldAccent/20 transition-all duration-300 w-full sm:w-auto text-center backdrop-blur-sm">View Ambience</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Slide 2 -->
+                <div class="swiper-slide relative flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=80');">
+                    <div class="absolute inset-0 bg-gradient-to-r from-emeraldDark/90 via-emeraldDeep/75 to-[#2c1d18]/80"></div>
+                    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center text-[#fdfbf7]">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-goldAccent/20 border border-goldAccent/40 mb-6 backdrop-blur-sm">
+                            <i class="fa-solid fa-award text-goldAccent text-xs"></i>
+                            <span class="text-xs uppercase tracking-[0.25em] text-[#fdfbf7] font-medium">Precision Roasted Daily</span>
+                        </div>
+                        <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-wide text-[#fdfbf7] leading-[1.1] mb-6">
+                            Artisanal Brews & Micro-Lot Blends
+                        </h1>
+                        <p class="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-[#e0d6cb] font-light tracking-wide mb-10 leading-relaxed">
+                            Savor our signature 24K Gold Espresso Reserve and house-infused velvet lattes served in handcrafted pottery.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                            <a href="#specialties" class="px-8 py-4 bg-goldAccent text-emeraldDeep text-xs uppercase tracking-[0.25em] font-semibold hover:bg-[#fdfbf7] transition-all duration-300 w-full sm:w-auto text-center">Signature Brews</a>
+                            <button onclick="openReserveModal()" class="px-8 py-4 border border-goldAccent/50 text-[#fdfbf7] text-xs uppercase tracking-[0.25em] font-semibold hover:bg-goldAccent/20 transition-all duration-300 w-full sm:w-auto text-center backdrop-blur-sm">Book Experience</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT / LOCATION HIGHLIGHTS -->
+    <section id="about" class="py-20 bg-emeraldDeep text-[#fdfbf7] border-b border-goldAccent/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flex items-start gap-4 p-6 bg-[#1f382a]/50 border border-goldAccent/20 rounded-sm">
+                    <div class="p-3 bg-goldAccent/20 text-goldAccent rounded-sm">
+                        <i class="fa-solid fa-location-dot text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl text-goldAccent mb-1">Prime Marine Lines</h3>
+                        <p class="text-xs text-[#d1c7bc] leading-relaxed">
+                            Marine Line Road, Mumbai, Maharashtra.<br>Panoramic coastal air with luxury lounge aesthetic.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 bg-[#1f382a]/50 border border-goldAccent/20 rounded-sm">
+                    <div class="p-3 bg-goldAccent/20 text-goldAccent rounded-sm">
+                        <i class="fa-solid fa-clock text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl text-goldAccent mb-1">Operating Hours</h3>
+                        <p class="text-xs text-[#d1c7bc] leading-relaxed">
+                            Mon – Sun: 8:00 AM – 11:30 PM<br>
+                            Breakfast, Artisanal High-Tea & Evening Brews.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 bg-[#1f382a]/50 border border-goldAccent/20 rounded-sm">
+                    <div class="p-3 bg-goldAccent/20 text-goldAccent rounded-sm">
+                        <i class="fa-solid fa-leaf text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl text-goldAccent mb-1">Artisanal Craft</h3>
+                        <p class="text-xs text-[#d1c7bc] leading-relaxed">
+                            Ethically sourced micro-lot beans, 100% organic produce & French pastry mastery.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIALTY SLIDERS SECTION -->
+    <section id="specialties" class="py-24 bg-[#112218] text-[#fdfbf7] relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- COFFEE SLIDER -->
+            <div class="mb-20">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.3em] text-goldAccent font-medium block mb-2">Handcrafted Micro-Lots</span>
+                        <h2 class="font-serif text-3xl md:text-5xl font-normal text-[#fdfbf7]">Signature Espresso & Specialty Brews</h2>
+                    </div>
+                </div>
+
+                <div class="swiper coffee-swiper">
+                    <div class="swiper-wrapper" id="coffee-slider-wrapper">
+                        <!-- Dynamic Coffee Slides generated via JS -->
+                    </div>
+                    <div class="swiper-pagination mt-6"></div>
+                </div>
+            </div>
+
+            <!-- HEALTHY FOOD SLIDER -->
+            <div>
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.3em] text-goldAccent font-medium block mb-2">Nourish & Flourish</span>
+                        <h2 class="font-serif text-3xl md:text-5xl font-normal text-[#fdfbf7]">Gourmet Healthy Bowls & Tartines</h2>
+                    </div>
+                </div>
+
+                <div class="swiper food-swiper">
+                    <div class="swiper-wrapper" id="food-slider-wrapper">
+                        <!-- Dynamic Food Slides generated via JS -->
+                    </div>
+                    <div class="swiper-pagination mt-6"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FULL GOURMET MENU SECTION -->
+    <section id="menu" class="py-24 bg-creamLight text-[#1c241e]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.3em] text-mochaBrown font-semibold block mb-2">Culinary Collection</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-normal text-emeraldDeep mb-4">Gourmet Menu</h2>
+                <p class="text-xs sm:text-sm text-[#61544a] font-light leading-relaxed">
+                    Every dish is thoughtfully prepared using organic greens, artisanal cheeses, house-fermented doughs, and ethically sourced micro-lot coffee beans.
+                </p>
+            </div>
+
+            <!-- Filters Bar -->
+            <div class="flex flex-col lg:flex-row gap-6 items-center justify-between mb-12 bg-creamDark p-4 rounded-sm border border-[#d6cbbe]">
+                <!-- Categories -->
+                <div class="flex flex-wrap items-center gap-2 justify-center lg:justify-start w-full lg:w-auto" id="category-tabs">
+                    <button onclick="setCategory('All')" class="category-btn active px-4 py-2 text-xs uppercase tracking-wider font-semibold transition-all rounded-sm bg-emeraldDeep text-goldAccent">All Items</button>
+                    <button onclick="setCategory('Gourmet Toast & Tartines')" class="category-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold transition-all rounded-sm text-mochaBrown hover:bg-[#e4dacb]">Toasts & Tartines</button>
+                    <button onclick="setCategory('Artisanal Paninis & Sandwiches')" class="category-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold transition-all rounded-sm text-mochaBrown hover:bg-[#e4dacb]">Paninis</button>
+                    <button onclick="setCategory('Premium Salads & Bowls')" class="category-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold transition-all rounded-sm text-mochaBrown hover:bg-[#e4dacb]">Salads & Bowls</button>
+                    <button onclick="setCategory('Indulgent Bakery & Desserts')" class="category-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold transition-all rounded-sm text-mochaBrown hover:bg-[#e4dacb]">Bakery</button>
+                </div>
+
+                <!-- Search & Dietary -->
+                <div class="flex flex-col sm:flex-row items-center gap-3 w-full lg:w-auto">
+                    <div class="relative w-full sm:w-64">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 transform -translate-y-1/2 text-[#807063] text-xs"></i>
+                        <input type="text" id="menu-search" oninput="renderMenu()" placeholder="Search gourmet menu..." class="w-full bg-creamLight text-xs pl-9 pr-4 py-2 border border-[#cbbfb2] focus:outline-none focus:border-emeraldDeep">
+                    </div>
+                    <select id="diet-filter" onchange="renderMenu()" class="w-full sm:w-auto bg-creamLight text-xs px-3 py-2 border border-[#cbbfb2] text-[#5c4033] font-medium focus:outline-none focus:border-emeraldDeep">
+                        <option value="all">All Preferences</option>
+                        <option value="vegan">Vegan Only</option>
+                        <option value="glutenFree">Gluten-Free Only</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Menu items injected via JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERIOR & AMBIENCE GALLERY -->
+    <section id="ambience" class="py-24 bg-emeraldDeep text-[#fdfbf7]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.3em] text-goldAccent font-semibold block mb-2">Aesthetic Haven</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-normal text-[#fdfbf7] mb-4">Luxury Interior & Mood</h2>
+                <p class="text-xs sm:text-sm text-[#c7bcaf] font-light leading-relaxed">
+                    Designed with bespoke emerald velvet, warm dark walnut timber, and floor-to-ceiling vistas over Marine Lines.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="relative h-96 group overflow-hidden border border-goldAccent/30 rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Main Emerald Lounge" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDark via-emeraldDark/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8">
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-goldAccent font-bold block mb-1">Space 01</span>
+                        <h3 class="font-serif text-2xl text-[#fdfbf7] mb-1">Main Emerald Dining Lounge</h3>
+                        <p class="text-xs text-[#d1c7bc] font-light">Curated velvet seating paired with natural brass minimalist architectural finishes.</p>
+                    </div>
+                </div>
+
+                <div class="relative h-96 group overflow-hidden border border-goldAccent/30 rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80" alt="Custom Espresso Bar" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDark via-emeraldDark/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8">
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-goldAccent font-bold block mb-1">Space 02</span>
+                        <h3 class="font-serif text-2xl text-[#fdfbf7] mb-1">Custom Copper Espresso Bar</h3>
+                        <p class="text-xs text-[#d1c7bc] font-light">Custom La Marzocco coffee station handled by certified world-class baristas.</p>
+                    </div>
+                </div>
+
+                <div class="relative h-96 group overflow-hidden border border-goldAccent/30 rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=80" alt="Quiet Reading Nook" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDark via-emeraldDark/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8">
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-goldAccent font-bold block mb-1">Space 03</span>
+                        <h3 class="font-serif text-2xl text-[#fdfbf7] mb-1">Quiet Reading Nook</h3>
+                        <p class="text-xs text-[#d1c7bc] font-light">Soft ambient lighting overlooking Marine Lines with warm espresso wood panelling.</p>
+                    </div>
+                </div>
+
+                <div class="relative h-96 group overflow-hidden border border-goldAccent/30 rounded-sm">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="VIP Private Tasting Room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDark via-emeraldDark/40 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8">
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-goldAccent font-bold block mb-1">Space 04</span>
+                        <h3 class="font-serif text-2xl text-[#fdfbf7] mb-1">VIP Private Tasting Room</h3>
+                        <p class="text-xs text-[#d1c7bc] font-light">An intimate reservation-only space for multi-course coffee pairings.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & FOOTER -->
+    <footer id="contact" class="bg-[#0b1710] text-[#fdfbf7] pt-20 pb-12 border-t border-goldAccent/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                
+                <!-- Col 1 -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-goldAccent/20 border border-goldAccent flex items-center justify-center text-goldAccent">
+                            <i class="fa-solid fa-mug-hot"></i>
+                        </div>
+                        <span class="font-serif text-xl tracking-[0.2em] font-semibold text-[#fdfbf7]">CLOUD NINE</span>
+                    </div>
+                    <p class="text-xs text-[#b8aba0] font-light leading-relaxed mb-6">
+                        An opulent destination for coffee connoisseurs and lovers of refined organic dining on Marine Lines, Mumbai.
+                    </p>
+                    <a href="https://instagram.com/cloudnineespresso" target="_blank" class="w-9 h-9 rounded-full bg-emeraldCard border border-goldAccent/30 inline-flex items-center justify-center text-goldAccent hover:bg-goldAccent hover:text-emeraldDeep transition-all">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+
+                <!-- Col 2: Contact Details -->
+                <div>
+                    <h4 class="font-serif text-lg text-goldAccent mb-6 tracking-wide">Contact Us</h4>
+                    <ul class="space-y-4 text-xs font-light text-[#d1c7bc]">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone text-goldAccent mt-1"></i>
+                            <div>
+                                <span class="block text-[10px] uppercase text-[#887b6f]">Telephone</span>
+                                <a href="tel:1234567890" class="hover:text-goldAccent text-sm font-medium">1234567890</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope text-goldAccent mt-1"></i>
+                            <div>
+                                <span class="block text-[10px] uppercase text-[#887b6f]">Email</span>
+                                <a href="mailto:cloudnineespresso@gmail.com" class="hover:text-goldAccent font-mono text-xs">cloudnineespresso@gmail.com</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-brands fa-instagram text-goldAccent mt-1"></i>
+                            <div>
+                                <span class="block text-[10px] uppercase text-[#887b6f]">Instagram</span>
+                                <a href="https://instagram.com/cloudnineespresso" target="_blank" class="hover:text-goldAccent">@cloudnineespresso</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Address -->
+                <div>
+                    <h4 class="font-serif text-lg text-goldAccent mb-6 tracking-wide">Location</h4>
+                    <div class="flex items-start gap-3 text-xs font-light text-[#d1c7bc] mb-4">
+                        <i class="fa-solid fa-location-dot text-goldAccent mt-1"></i>
+                        <span>Marine Line Road,<br>Mumbai, Maharashtra 400020,<br>India</span>
+                    </div>
+                    <p class="text-[11px] text-[#887b6f] italic leading-relaxed">
+                        Valet parking available for all guests. Reservations recommended for weekend evenings.
+                    </p>
+                </div>
+
+                <!-- Col 4 -->
+                <div>
+                    <h4 class="font-serif text-lg text-goldAccent mb-6 tracking-wide">Private Events</h4>
+                    <p class="text-xs text-[#b8aba0] font-light leading-relaxed mb-6">
+                        Host private coffee tastings, corporate meets, or intimate celebrations in our VIP lounge.
+                    </p>
+                    <button onclick="openReserveModal()" class="w-full py-3 bg-goldAccent text-emeraldDeep text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#fdfbf7] transition-all">
+                        Book An Experience
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-[#1f382a] text-center text-xs text-[#706458] flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>© 2026 Cloud Nine Espresso, Mumbai. All Rights Reserved.</p>
+                <div class="flex space-x-6 text-[11px]">
+                    <a href="#" class="hover:text-goldAccent">Privacy Policy</a>
+                    <a href="#" class="hover:text-goldAccent">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ITEM DETAIL MODAL -->
+    <div id="item-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-emeraldDeep border border-goldAccent/40 text-[#fdfbf7] max-w-lg w-full rounded-sm overflow-hidden relative shadow-2xl">
+            <button onclick="closeItemModal()" class="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-black/50 text-[#fdfbf7] flex items-center justify-center hover:bg-goldAccent hover:text-emeraldDeep transition-all">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="h-64 relative">
+                <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6">
+                <span id="modal-category" class="text-[10px] uppercase tracking-widest text-goldAccent font-bold block mb-1"></span>
+                <h3 id="modal-title" class="font-serif text-2xl text-[#fdfbf7] mb-2"></h3>
+                <p id="modal-desc" class="text-xs text-[#d1c7bc] font-light leading-relaxed mb-6"></p>
+                <div class="flex items-center justify-between border-t border-goldAccent/20 pt-4">
+                    <span id="modal-price" class="font-serif text-2xl font-semibold text-goldAccent"></span>
+                    <button onclick="closeItemModal(); openReserveModal();" class="px-6 py-3 bg-goldAccent text-emeraldDeep text-xs uppercase tracking-widest font-semibold hover:bg-[#fdfbf7] transition-all">
+                        Order At Table
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TABLE RESERVATION MODAL -->
+    <div id="reserve-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+        <div class="bg-emeraldDeep border border-goldAccent/50 text-[#fdfbf7] max-w-md w-full p-8 rounded-sm relative shadow-2xl">
+            <button onclick="closeReserveModal()" class="absolute top-4 right-4 text-goldAccent hover:text-[#fdfbf7]">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <div id="reservation-form-container">
+                <div class="text-center mb-6">
+                    <span class="text-[10px] uppercase tracking-[0.25em] text-goldAccent font-bold block mb-1">Marine Lines, Mumbai</span>
+                    <h3 class="font-serif text-3xl font-normal text-[#fdfbf7]">Reserve A Table</h3>
+                </div>
+
+                <form onsubmit="handleReservation(event)" class="space-y-4 text-xs">
+                    <div>
+                        <label class="block text-[10px] uppercase tracking-wider text-goldAccent mb-1">Full Name</label>
+                        <input type="text" required placeholder="e.g. Ananya Sharma" class="w-full bg-[#1c3528] border border-goldAccent/30 p-2.5 text-[#fdfbf7] focus:outline-none focus:border-goldAccent">
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-wider text-goldAccent mb-1">Phone</label>
+                            <input type="tel" required placeholder="1234567890" class="w-full bg-[#1c3528] border border-goldAccent/30 p-2.5 text-[#fdfbf7] focus:outline-none focus:border-goldAccent">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-wider text-goldAccent mb-1">Guests</label>
+                            <select class="w-full bg-[#1c3528] border border-goldAccent/30 p-2.5 text-[#fdfbf7] focus:outline-none focus:border-goldAccent">
+                                <option>1 Guest</option>
+                                <option>2 Guests</option>
+                                <option>3-4 Guests</option>
+                                <option>5+ VIP Private</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-wider text-goldAccent mb-1">Date</label>
+                            <input type="date" required class="w-full bg-[#1c3528] border border-goldAccent/30 p-2.5 text-[#fdfbf7] focus:outline-none focus:border-goldAccent">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-wider text-goldAccent mb-1">Time</label>
+                            <select class="w-full bg-[#1c3528] border border-goldAccent/30 p-2.5 text-[#fdfbf7] focus:outline-none focus:border-goldAccent">
+                                <option>09:00 AM</option>
+                                <option>12:30 PM</option>
+                                <option>05:00 PM</option>
+                                <option>08:30 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full py-3.5 bg-goldAccent text-emeraldDeep text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#fdfbf7] transition-all mt-4">
+                        Confirm Reservation
+                    </button>
+                </form>
+            </div>
+
+            <div id="reservation-success" class="hidden text-center py-8">
+                <i class="fa-solid fa-circle-check text-5xl text-goldAccent mb-4"></i>
+                <h3 class="font-serif text-2xl text-[#fdfbf7] mb-2">Reservation Confirmed</h3>
+                <p class="text-xs text-[#d1c7bc] font-light leading-relaxed">
+                    We look forward to welcoming you at Cloud Nine Espresso, Marine Lines.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Swiper JS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // DATA DEFINITIONS
+        const COFFEE_SLIDER_ITEMS = [
+            {
+                id: 'c1',
+                name: '24K Gold Leaf Reserve Espresso',
+                price: 680,
+                tag: 'Signature',
+                rating: 4.9,
+                description: 'Double-shot Ethiopian Yirgacheffe micro-lot crowned with intricate chocolate swirl art and pure 24k edible gold leaf dust.',
+                image: 'https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=800&q=80'
+            },
+            {
+                id: 'c2',
+                name: 'Pistachio Matcha Cloud Latte',
+                price: 590,
+                tag: 'Chef Favorite',
+                rating: 4.8,
+                description: 'Ceremonial grade Uji matcha layered with roasted pistachio milk, crowned with rich whipped cream and matcha dusting.',
+                image: 'https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80'
+            },
+            {
+                id: 'c3',
+                name: 'Smoked Bourbon Vanilla Latte',
+                price: 520,
+                tag: 'Bestseller',
+                rating: 4.9,
+                description: 'Aged Bourbon vanilla syrup infusion with steamed oak-milk espresso, cold-smoked at your table.',
+                image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80'
+            },
+            {
+                id: 'c4',
+                name: 'Cloud Nine Cold Drip Nitro',
+                price: 490,
+                tag: 'Limited Batch',
+                rating: 4.7,
+                description: '24-hour slow drip cold brew infused with nitrogen for a silky, naturally sweet Guinness-like pour.',
+                image: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80'
+            }
+        ];
+
+        const HEALTHY_SLIDER_ITEMS = [
+            {
+                id: 'h1',
+                name: 'Truffle & Hass Avocado Tartine',
+                price: 820,
+                tag: 'Organic',
+                rating: 4.9,
+                description: 'Fresh Hass avocado, shaved black winter truffle, poached farm egg & micro-herbs on sourdough.',
+                image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80'
+            },
+            {
+                id: 'h2',
+                name: 'Amazonian Acai Superfood Bowl',
+                price: 740,
+                tag: 'Antioxidant Rich',
+                rating: 4.8,
+                description: 'Organic acai blend topped with dragonfruit, almond butter drip, cacao nibs & wild honey.',
+                image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80'
+            },
+            {
+                id: 'h3',
+                name: 'Mediterranean Burrata & Fig Salad',
+                price: 890,
+                tag: 'Artisanal',
+                rating: 4.9,
+                description: 'Creamy fresh Italian burrata, caramelized fresh figs, wild arugula, pine nuts & balsamic glaze.',
+                image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80'
+            }
+        ];
+
+        const FULL_MENU = [
+            { id: 'm1', category: 'Gourmet Toast & Tartines', name: 'Smoked Norwegian Salmon & Caviar', price: 980, desc: 'Cured Norwegian salmon, whipped dill chive cream cheese, caper berries & black caviar on toasted brioche.', image: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80', vegan: false, glutenFree: false },
+            { id: 'm2', category: 'Gourmet Toast & Tartines', name: 'Wild Forest Mushroom & Thyme', price: 740, desc: 'Sautéed Morel & Shiitake mushrooms, garlic herb emulsion, goat cheese mousse on rustic sourdough.', image: 'https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?auto=format&fit=crop&w=800&q=80', vegan: false, glutenFree: false },
+            { id: 'm3', category: 'Gourmet Toast & Tartines', name: 'Hass Avocado & Truffle Flakes', price: 820, desc: 'Pure avocado mash, chili threads, shaved Italian black truffle & extra virgin olive oil drip.', image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80', vegan: true, glutenFree: false },
+            { id: 'm4', category: 'Artisanal Paninis & Sandwiches', name: 'Pesto Burrata & Heirloom Tomato Ciabatta', price: 850, desc: 'Melting fresh burrata cheese, sun-ripened tomatoes, pine nut basil pesto on grilled olive ciabatta.', image: 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80', vegan: false, glutenFree: false },
+            { id: 'm5', category: 'Artisanal Paninis & Sandwiches', name: 'Charcoal Grilled Truffle Veggie Press', price: 780, desc: 'Zucchini ribbons, roasted bell peppers, scamorza cheese, truffle spread in activated charcoal sourdough.', image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=800&q=80', vegan: false, glutenFree: false },
+            { id: 'm6', category: 'Premium Salads & Bowls', name: 'Green Goddess Avocado & Edamame Bowl', price: 720, desc: 'Organic baby kale, baby spinach, edamame, cucumber ribbons & pumpkin seeds in house green dressing.', image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80', vegan: true, glutenFree: true },
+            { id: 'm7', category: 'Indulgent Bakery & Desserts', name: 'Sicilian Pistachio Cream Croissant', price: 450, desc: 'Twice-baked French butter croissant filled with house-made bronte pistachio praline paste and gold dust.', image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80', vegan: false, glutenFree: false },
+            { id: 'm8', category: 'Indulgent Bakery & Desserts', name: '70% Valrhona Dark Chocolate Hazelnut Tart', price: 550, desc: 'Rich French chocolate ganache tart, roasted Piedmont hazelnut crunch, topped with sea salt flakes.', image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80', vegan: false, glutenFree: false }
+        ];
+
+        let selectedCategory = 'All';
+
+        // RENDER FUNCTIONS
+        function renderSliders() {
+            const coffeeWrapper = document.getElementById('coffee-slider-wrapper');
+            coffeeWrapper.innerHTML = COFFEE_SLIDER_ITEMS.map(item => `
+                <div class="swiper-slide bg-emeraldCard border border-goldAccent/20 rounded-sm overflow-hidden flex flex-col justify-between p-4">
+                    <div>
+                        <div class="relative h-56 overflow-hidden mb-4">
+                            <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">
+                            <span class="absolute top-2 left-2 bg-emeraldDeep/90 text-goldAccent text-[9px] uppercase px-2 py-0.5 border border-goldAccent/40 font-semibold">${item.tag}</span>
+                        </div>
+                        <h3 class="font-serif text-xl text-[#fdfbf7] mb-2">${item.name}</h3>
+                        <p class="text-xs text-[#bcada1] font-light mb-4 line-clamp-2">${item.description}</p>
+                    </div>
+                    <div class="flex justify-between items-center border-t border-goldAccent/10 pt-3">
+                        <span class="text-base font-semibold text-goldAccent">₹ ${item.price}</span>
+                        <button onclick='openItemModal(${JSON.stringify(item)})' class="text-xs text-[#fdfbf7] hover:text-goldAccent font-medium">Inspect <i class="fa-solid fa-arrow-right text-[10px]"></i></button>
+                    </div>
+                </div>
+            `).join('');
+
+            const foodWrapper = document.getElementById('food-slider-wrapper');
+            foodWrapper.innerHTML = HEALTHY_SLIDER_ITEMS.map(item => `
+                <div class="swiper-slide bg-emeraldCard border border-goldAccent/20 rounded-sm overflow-hidden flex flex-col justify-between p-4">
+                    <div>
+                        <div class="relative h-56 overflow-hidden mb-4">
+                            <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">
+                            <span class="absolute top-2 left-2 bg-emeraldDeep/90 text-goldAccent text-[9px] uppercase px-2 py-0.5 border border-goldAccent/40 font-semibold">${item.tag}</span>
+                        </div>
+                        <h3 class="font-serif text-xl text-[#fdfbf7] mb-2">${item.name}</h3>
+                        <p class="text-xs text-[#bcada1] font-light mb-4 line-clamp-2">${item.description}</p>
+                    </div>
+                    <div class="flex justify-between items-center border-t border-goldAccent/10 pt-3">
+                        <span class="text-base font-semibold text-goldAccent">₹ ${item.price}</span>
+                        <button onclick='openItemModal(${JSON.stringify(item)})' class="text-xs text-[#fdfbf7] hover:text-goldAccent font-medium">Inspect <i class="fa-solid fa-arrow-right text-[10px]"></i></button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderMenu() {
+            const searchVal = document.getElementById('menu-search').value.toLowerCase();
+            const dietVal = document.getElementById('diet-filter').value;
+            const grid = document.getElementById('menu-grid');
+
+            const filtered = FULL_MENU.filter(item => {
+                const matchCat = selectedCategory === 'All' || item.category === selectedCategory;
+                const matchSearch = item.name.toLowerCase().includes(searchVal) || item.desc.toLowerCase().includes(searchVal);
+                const matchDiet = dietVal === 'all' ? true : dietVal === 'vegan' ? item.vegan : item.glutenFree;
+                return matchCat && matchSearch && matchDiet;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 text-mochaBrown font-serif text-lg">No culinary items found matching your filters.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white border border-[#e6ded5] rounded-sm overflow-hidden shadow-sm hover:border-goldAccent/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden bg-[#e0d6cb]">
+                            <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <span class="text-[10px] uppercase tracking-widest text-goldAccent font-bold block mb-1">${item.category}</span>
+                            <h3 class="font-serif text-xl font-medium text-emeraldDeep mb-2">${item.name}</h3>
+                            <p class="text-xs text-[#61544a] font-light leading-relaxed mb-4">${item.desc}</p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-[#faf7f2] border-t border-[#f0e8df] flex items-center justify-between">
+                        <span class="font-serif text-xl font-semibold text-emeraldDeep">₹ ${item.price}</span>
+                        <button onclick='openItemModal(${JSON.stringify(item)})' class="px-3.5 py-1.5 bg-emeraldDeep text-goldAccent text-[11px] uppercase tracking-wider font-semibold hover:bg-goldAccent hover:text-emeraldDeep transition-all">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function setCategory(cat) {
+            selectedCategory = cat;
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('bg-emeraldDeep', 'text-goldAccent');
+                btn.classList.add('text-mochaBrown');
+            });
+            event.target.classList.add('bg-emeraldDeep', 'text-goldAccent');
+            renderMenu();
+        }
+
+        // MODAL HANDLERS
+        function openItemModal(item) {
+            document.getElementById('modal-img').src = item.image;
+            document.getElementById('modal-category').innerText = item.category || 'Specialty';
+            document.getElementById('modal-title').innerText = item.name;
+            document.getElementById('modal-desc').innerText = item.description || item.desc;
+            document.getElementById('modal-price').innerText = `₹ ${item.price}`;
+            document.getElementById('item-modal').classList.remove('hidden');
+        }
+
+        function closeItemModal() {
+            document.getElementById('item-modal').classList.add('hidden');
+        }
+
+        function openReserveModal() {
+            document.getElementById('reserve-modal').classList.remove('hidden');
+            document.getElementById('reservation-form-container').classList.remove('hidden');
+            document.getElementById('reservation-success').classList.add('hidden');
+        }
+
+        function closeReserveModal() {
+            document.getElementById('reserve-modal').classList.add('hidden');
+        }
+
+        function handleReservation(e) {
+            e.preventDefault();
+            document.getElementById('reservation-form-container').classList.add('hidden');
+            document.getElementById('reservation-success').classList.remove('hidden');
+            setTimeout(() => {
+                closeReserveModal();
+            }, 3000);
+        }
+
+        // INIT SWIPERS & PAGE
+        document.addEventListener('DOMContentLoaded', () => {
+            renderSliders();
+            renderMenu();
+
+            new Swiper('.hero-swiper', {
+                autoplay: { delay: 5000 },
+                pagination: { el: '.swiper-pagination', clickable: true },
+                loop: true
+            });
+
+            new Swiper('.coffee-swiper', {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                pagination: { el: '.swiper-pagination', clickable: true },
+                breakpoints: {
+                    640: { slidesPerView: 2 },
+                    1024: { slidesPerView: 3 }
+                }
+            });
+
+            new Swiper('.food-swiper', {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                pagination: { el: '.swiper-pagination', clickable: true },
+                breakpoints: {
+                    640: { slidesPerView: 2 },
+                    1024: { slidesPerView: 3 }
+                }
+            });
+        });
+    </script>
+</body>
+</html> 
